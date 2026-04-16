@@ -1,0 +1,14 @@
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\bin\Debug\net9.0\converter.exe
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\bin\Debug\net9.0\converter.deps.json
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\bin\Debug\net9.0\converter.runtimeconfig.json
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\bin\Debug\net9.0\converter.dll
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\bin\Debug\net9.0\converter.pdb
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.AssemblyInfoInputs.cache
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.AssemblyInfo.cs
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.csproj.CoreCompileInputs.cache
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.dll
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\refint\converter.dll
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.pdb
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.genruntimeconfig.cache
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\ref\converter.dll
