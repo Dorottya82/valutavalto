@@ -12,3 +12,4 @@ D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net
 D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.pdb
 D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.genruntimeconfig.cache
 D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\ref\converter.dll
+D:\Munka\12C\Tapolcsányi Dorottya\valutavalto\converter\converter\obj\Debug\net9.0\converter.sourcelink.json

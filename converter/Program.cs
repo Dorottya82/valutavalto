@@ -29,8 +29,8 @@ namespace converter
             Console.WriteLine($"{f}Ft = {fe} Euro");
             Console.WriteLine($"{f}Ft = {fd} Dollár");
 
-            Console.WriteLine($"{e}Euro = {ef:n2} Forint");
-            Console.WriteLine($"{e}Euro = {ed:n2} Dollár");
+            Console.WriteLine($"{e}Euro = {ef} Forint");
+            Console.WriteLine($"{e}Euro = {ed} Dollár");
 
             Console.WriteLine($"{d}Dollar = {df} Forint");
             Console.WriteLine($"{d}Dollar = {de} Euro");
